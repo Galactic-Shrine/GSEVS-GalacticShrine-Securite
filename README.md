@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Securite`
 
 Shared security services used by GSEVS modules.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation

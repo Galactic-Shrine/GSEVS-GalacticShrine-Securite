@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Securite`
 
 Services de sécurité partagés par les modules GSEVS.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation
